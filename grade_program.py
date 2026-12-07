@@ -5,35 +5,36 @@
 
 
 def calc_mark(level_str):
-    match level_str:
 
-        # Give each level its own percentage.
-        case "4+":
-            percentage = 98
-        case "4":
-            percentage = 91
-        case "4-":
-            percentage = 83
-        case "3+":
-            percentage = 78
-        case "3":
-            percentage = 75
-        case "3-":
-            percentage = 71
-        case "2+":
-            percentage = 68
-        case "2":
-            percentage = 65
-        case "2-":
-            percentage = 61
-        case "1+":
-            percentage = 58
-        case "1":
-            percentage = 55
-        case "1-":
-            percentage = 51
-        case _:
-            percentage = -1
+    # Give each level its own percentage.
+    if level_str == "4+":
+        percentage = 98
+    elif level_str == "4":
+        percentage = 98
+    elif level_str == "4":
+        percentage = 91
+    elif level_str == "4-":
+        percentage = 83
+    elif level_str == "3+":
+        percentage = 78
+    elif level_str == "3":
+        percentage = 75
+    elif level_str == "3-":
+        percentage = 71
+    elif level_str == "2+":
+        percentage = 68
+    elif level_str == "2":
+        percentage = 65
+    elif level_str == "2-":
+        percentage = 61
+    elif level_str == "1+":
+        percentage = 58
+    elif level_str == "1":
+        percentage = 55
+    elif level_str == "1-":
+        percentage = 51
+    else:
+        percentage = -1
     return percentage
 
 
