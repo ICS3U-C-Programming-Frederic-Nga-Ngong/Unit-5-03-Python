@@ -9,7 +9,7 @@ def calc_mark(level_str):
     # Give each level its own percentage.
     if level_str == "4+":
         percentage = 98
-    elif level_str == "4":
+    elif level_str == "4-":
         percentage = 98
     elif level_str == "4":
         percentage = 91
